@@ -1,0 +1,897 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>L’ordre public et la dignité : l’affaire du « lancer de nain » — Activité EMC 4e</title>
+<meta name="claude:search" content="Activité interactive d'enseignement moral et civique pour la classe de 4e sur l'ordre public, à partir de l'arrêt du Conseil d'État de 1995 sur le spectacle de lancer de nain à Morsang-sur-Orge. Les élèves découvrent l'affaire, les composantes de l'ordre public (sécurité, tranquillité, salubrité, dignité), la proportionnalité des mesures, puis rédigent un avis argumenté. Mise en page bleu-blanc-rouge avec lexique cliquable, accessibilité et export Word.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,wght@0,400;0,600;0,700;1,400&family=Source+Sans+3:wght@400;600;700&display=swap">
+<style>
+/* Palette EMC : bleu République, rouge Marianne, papier officiel. */
+:root{
+  --serif:"Source Serif 4","Iowan Old Style",Georgia,"Times New Roman",serif;
+  --ui:"Source Sans 3","Segoe UI",Roboto,system-ui,Helvetica,Arial,sans-serif;
+  --fs:17px; --lh:1.6; --ls:0em; --ws:0em;
+  --bg:#eef1f6; --card:#ffffff; --ink:#161b2e; --ink2:#535a72;
+  --line:#cfd5e3; --gold:#b8933b;
+  --navy:#1b2f86; --red:#b3161b; --orange:#a85b12; --ochre:#6d5320;
+  --green:#1f6b4f; --blue:#2850a8; --purple:#5b3a8c;
+  --ok:#1f6b3f; --no:#a3181c; --focus:#1b2f86;
+  --radius:12px;
+  --shadow:0 1px 2px rgba(20,30,60,.08),0 8px 22px rgba(20,30,60,.06);
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]):not([data-theme="contrast"]){
+    --bg:#0f1220; --card:#181c2e; --ink:#e8ebf5; --ink2:#a6adc6; --line:#323954;
+    --navy:#9db1f0; --red:#f08d8f; --orange:#e5a868; --ochre:#d3bb7d;
+    --green:#80c9a6; --blue:#9db1f0; --purple:#c2a8ea; --ok:#80c9a6; --no:#f08d8f; --focus:#9db1f0;
+    --shadow:0 1px 3px rgba(0,0,0,.6);
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0f1220; --card:#181c2e; --ink:#e8ebf5; --ink2:#a6adc6; --line:#323954;
+  --navy:#9db1f0; --red:#f08d8f; --orange:#e5a868; --ochre:#d3bb7d;
+  --green:#80c9a6; --blue:#9db1f0; --purple:#c2a8ea; --ok:#80c9a6; --no:#f08d8f; --focus:#9db1f0;
+  --shadow:0 1px 3px rgba(0,0,0,.6);
+}
+:root[data-theme="contrast"]{
+  --bg:#000; --card:#000; --ink:#fff; --ink2:#ffe74d; --line:#fff; --gold:#ffe74d;
+  --navy:#ffe74d; --red:#ffe74d; --orange:#ffe74d; --ochre:#ffe74d;
+  --green:#ffe74d; --blue:#ffe74d; --purple:#ffe74d; --focus:#ffe74d;
+  --ok:#44ff88; --no:#ff6b6b; --shadow:none;
+}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 70px)}
+body{margin:0;color:var(--ink);background:var(--bg);font-family:var(--ui);font-size:var(--fs);line-height:var(--lh);
+  letter-spacing:var(--ls);word-spacing:var(--ws);-webkit-text-size-adjust:100%}
+h1,h2,h3,.tag,.lvl b,legend,.dlg h2{font-family:var(--serif)}
+body.dys{ --ui:Verdana,'Trebuchet MS',Tahoma,sans-serif; --serif:Verdana,'Trebuchet MS',Tahoma,sans-serif; }
+body.dys p,body.dys li,body.dys .doc,body.dys .qtext{max-width:62ch}
+img{max-width:100%;height:auto}
+:focus-visible{outline:3px solid var(--focus);outline-offset:2px;border-radius:6px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:absolute;left:-9999px;top:0;background:var(--navy);color:#fff;padding:.6em 1em;z-index:999}
+.skip:focus{left:8px;top:8px}
+@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}}
+body.nomo *{animation:none!important;transition:none!important}
+
+header.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:var(--navy);color:#fff;
+  box-shadow:0 2px 14px rgba(15,25,60,.25)}
+header.bar::after{content:"";display:block;height:6px;
+  background:linear-gradient(90deg,#1b2f86 0 33.3%,#fff 33.3% 66.6%,#b3161b 66.6%)}
+:root[data-theme="contrast"] header.bar{background:#000;border-bottom:2px solid #ffe74d}
+:root[data-theme="contrast"] header.bar::after{display:none}
+:root[data-theme="dark"] header.bar{background:#1c2a63}
+.bar-in{max-width:1080px;margin:0 auto;padding:.55em .8em;display:flex;align-items:center;gap:.6em;flex-wrap:wrap}
+.bar h1{font-size:1em;margin:0;font-weight:700;flex:1 1 220px;min-width:0}
+.bar h1 span{display:block;font-weight:400;font-size:.8em;opacity:.88;font-family:var(--ui)}
+.bar button{font:inherit;font-size:.85em;cursor:pointer;border:1px solid rgba(255,255,255,.45);
+  background:rgba(255,255,255,.08);color:#fff;padding:.45em .8em;border-radius:10px}
+.bar button:hover{background:rgba(255,255,255,.2)}
+:root[data-theme="contrast"] .bar button{border-color:#ffe74d;color:#ffe74d}
+
+.steps{max-width:1080px;margin:0 auto;padding:.4em .8em .7em;display:flex;gap:.35em;flex-wrap:wrap}
+.steps button{flex:1 1 90px;font:inherit;font-size:.78em;cursor:pointer;border:2px solid var(--line);
+  background:var(--card);color:var(--ink2);padding:.4em .3em;border-radius:10px;text-align:center}
+.steps button[aria-current="true"]{border-color:var(--navy);color:var(--ink);font-weight:700;
+  background:color-mix(in srgb,var(--navy) 12%,var(--card))}
+.steps button.done{border-color:var(--ok);color:var(--ok)}
+.steps button.done[aria-current="true"]{color:var(--ink)}
+.steps b{display:block;font-size:1.05em}
+
+main{max-width:1080px;margin:0 auto;padding:1em .8em 4em}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1em 1.2em;margin:0 0 1.1em;box-shadow:var(--shadow);position:relative}
+.card>h2{margin:.1em 0 .6em;font-size:1.22em;font-weight:700}
+.card h3{margin:1.2em 0 .5em;font-size:1.03em}
+.tag{display:inline-block;font-size:.76em;font-weight:700;letter-spacing:.06em;
+  text-transform:uppercase;padding:.25em .7em;border-radius:999px;color:#fff;margin-bottom:.5em}
+:root[data-theme="contrast"] .tag{background:#000!important;color:#ffe74d;border:2px solid #ffe74d}
+.doc{border-left:5px solid var(--line);padding:.1em 0 .1em 1em;margin:.7em 0}
+.doc p{margin:.45em 0}
+.doc ul{margin:.3em 0;padding-left:1.3em}
+.law{background:color-mix(in srgb,var(--navy) 6%,var(--card));border:1px solid var(--line);border-radius:10px;
+  padding:.5em .9em;margin:.6em 0}
+.law .ref{font-size:.82em;font-weight:700;color:var(--navy);text-transform:uppercase;letter-spacing:.04em}
+.src{font-size:.82em;color:var(--ink2);font-style:italic}
+.hint-note{font-size:.88em;color:var(--ink2)}
+figure{margin:.8em 0}
+figcaption{font-size:.82em;color:var(--ink2);font-style:italic;margin-top:.3em}
+.demandes{counter-reset:d;list-style:none;padding:0;margin:.6em 0}
+.demandes li{counter-increment:d;display:flex;gap:.6em;align-items:baseline;padding:.35em .6em;margin:.3em 0;
+  border:2px solid var(--line);border-radius:10px;background:var(--card)}
+.demandes li::before{content:counter(d);font-weight:700;color:#fff;background:var(--red);border-radius:999px;
+  min-width:1.7em;height:1.7em;display:inline-grid;place-items:center;font-size:.85em}
+:root[data-theme="contrast"] .demandes li::before{background:#000;color:#ffe74d;border:2px solid #ffe74d}
+
+button.b{font:inherit;cursor:pointer;border-radius:10px;border:2px solid var(--line);
+  background:var(--card);color:var(--ink);padding:.5em .9em}
+button.b:hover{border-color:var(--navy)}
+button.primary{background:var(--navy);color:#fff;border-color:var(--navy);font-weight:600}
+:root[data-theme="contrast"] button.primary{background:#000;color:#ffe74d}
+.row{display:flex;gap:.6em;flex-wrap:wrap;align-items:center;margin-top:1em}
+.spacer{flex:1}
+
+.ex{border:2px dashed var(--line);border-radius:var(--radius);padding:.9em 1em;margin:.9em 0}
+.ex>p.qtext{margin:.1em 0 .8em;font-weight:600}
+.opt{display:flex;align-items:flex-start;gap:.6em;border:2px solid var(--line);
+  border-radius:10px;padding:.55em .7em;margin:.35em 0;background:var(--card);cursor:pointer}
+.opt:hover{border-color:var(--navy)}
+.opt input{margin-top:.25em;width:1.1em;height:1.1em;flex:0 0 auto}
+.opt.good{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 10%,var(--card))}
+.opt.bad{border-color:var(--no);background:color-mix(in srgb,var(--no) 10%,var(--card))}
+.opt .mark{font-weight:700;margin-left:auto;white-space:nowrap}
+.item{border:2px solid var(--line);border-radius:10px;padding:.55em .7em;margin:.4em 0;
+  background:var(--card);display:flex;gap:.6em;align-items:center;flex-wrap:wrap}
+.item .txt{flex:1 1 220px;min-width:0}
+.item .mini{font:inherit;font-size:.8em;cursor:pointer;border:2px solid var(--line);
+  background:var(--card);color:var(--ink);border-radius:8px;padding:.3em .6em}
+.item .mini[aria-pressed="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
+:root[data-theme="contrast"] .item .mini[aria-pressed="true"]{background:#000;color:#ffe74d}
+.item.good{border-color:var(--ok)} .item.bad{border-color:var(--no)}
+.item .mark{font-weight:700;white-space:nowrap}
+.ord{display:flex;gap:.3em}
+.ord button{font:inherit;cursor:pointer;border:2px solid var(--line);background:var(--card);
+  color:var(--ink);border-radius:8px;width:2.2em;height:2.2em;line-height:1}
+.fb{margin-top:.8em;padding:.7em .9em;border-radius:10px;font-size:.95em;border:2px solid var(--line)}
+.fb.ok{border-color:var(--ok);color:var(--ok)}
+.fb.no{border-color:var(--no);color:var(--no)}
+.fb.neutral{border-color:var(--line);color:var(--ink2)}
+.fb.ok>span,.fb.no>span,.fb.neutral>span{color:var(--ink)}
+.aide{margin-top:.7em}
+.aide>button{font:inherit;font-size:.88em;cursor:pointer;border:2px solid var(--ochre);
+  background:transparent;color:var(--ochre);border-radius:999px;padding:.35em .9em;margin-right:.4em}
+.aidebox{margin-top:.6em;padding:.7em .9em;border-left:5px solid var(--ochre);
+  background:color-mix(in srgb,var(--ochre) 9%,var(--card));border-radius:0 10px 10px 0;font-size:.95em}
+.alerte{margin:.7em 0;padding:.7em .9em;border-left:5px solid var(--red);
+  background:color-mix(in srgb,var(--red) 7%,var(--card));border-radius:0 10px 10px 0;font-size:.95em}
+input[type=text],textarea{font:inherit;color:var(--ink);background:var(--card);border:2px solid var(--line);
+  border-radius:10px;padding:.5em .7em;width:100%;max-width:100%}
+textarea{min-height:11em;line-height:1.7;resize:vertical}
+label.fl{display:block;font-weight:600;margin:.8em 0 .3em}
+.inline{display:inline-block;width:auto;min-width:7em;max-width:14em;margin:0 .2em}
+.lvl{display:grid;gap:.8em;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.lvl button{font:inherit;text-align:left;cursor:pointer;border:3px solid var(--line);
+  background:var(--card);color:var(--ink);border-radius:var(--radius);padding:.9em 1em}
+.lvl button:hover{border-color:var(--navy)}
+.lvl button[aria-pressed="true"]{border-color:var(--navy);background:color-mix(in srgb,var(--navy) 10%,var(--card))}
+.lvl b{display:block;font-size:1.1em;margin-bottom:.2em}
+.lvl span{font-size:.88em;color:var(--ink2)}
+button.lex{font:inherit;cursor:help;background:none;border:none;padding:0;color:var(--blue);
+  border-bottom:2px dotted var(--blue);line-height:inherit;text-align:inherit}
+button.lex:hover{background:color-mix(in srgb,var(--blue) 14%,transparent)}
+button.lex::after{content:"\00a0\25BE";font-size:.75em;vertical-align:.15em}
+:root[data-theme="contrast"] button.lex{color:#ffe74d;border-bottom-color:#ffe74d}
+.pop{position:fixed;z-index:300;max-width:min(340px,86vw);background:var(--card);color:var(--ink);
+  border:2px solid var(--navy);border-radius:12px;padding:.85em 1em .9em;
+  box-shadow:0 12px 34px rgba(15,25,60,.35);font-size:.95em;line-height:1.55}
+.pop[hidden]{display:none}
+.pop .popterm{font-family:var(--serif);font-weight:700;font-size:1.1em;color:var(--red);margin:0 1.6em .25em 0}
+.pop .popdef{margin:0}
+.pop .popclose{position:absolute;top:.35em;right:.4em;font:inherit;line-height:1;cursor:pointer;
+  background:none;border:none;color:var(--ink2);padding:.25em .4em;border-radius:6px}
+table.rec{width:100%;border-collapse:collapse;font-size:.92em;margin:.6em 0}
+table.rec th,table.rec td{border:1px solid var(--line);padding:.45em .6em;text-align:left;vertical-align:top}
+table.rec th{background:color-mix(in srgb,var(--navy) 10%,var(--card))}
+.rep{border:2px solid var(--line);border-radius:10px;padding:.7em .9em;margin:.5em 0}
+dialog{border:none;border-radius:var(--radius);padding:0;max-width:min(560px,94vw);
+  background:var(--card);color:var(--ink);box-shadow:0 10px 50px rgba(0,0,0,.35)}
+dialog::backdrop{background:rgba(10,15,25,.6)}
+.dlg{padding:1.2em 1.3em}
+.dlg h2{margin:.1em 0 .8em;font-size:1.15em}
+fieldset{border:2px solid var(--line);border-radius:10px;margin:.8em 0;padding:.7em .9em}
+legend{font-weight:700;font-size:.92em;padding:0 .4em}
+.seg{display:flex;gap:.35em;flex-wrap:wrap}
+.seg button{font:inherit;font-size:.9em;cursor:pointer;border:2px solid var(--line);
+  background:var(--card);color:var(--ink);border-radius:8px;padding:.35em .7em}
+.seg button[aria-pressed="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
+:root[data-theme="contrast"] .seg button[aria-pressed="true"]{background:#000;color:#ffe74d;border-color:#ffe74d}
+.speak{font:inherit;font-size:.82em;cursor:pointer;border:2px solid var(--blue);background:transparent;
+  color:var(--blue);border-radius:999px;padding:.25em .75em;margin-left:.4em;white-space:nowrap}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:1.2em;z-index:200;
+  background:var(--navy);color:#fff;padding:.6em 1.1em;border-radius:999px;font-size:.9em;box-shadow:var(--shadow)}
+@media print{
+  header.bar,.steps,.row,.aide,.speak,dialog{display:none!important}
+  body{background:#fff;color:#000;font-size:11pt}
+  .card{break-inside:avoid;box-shadow:none;border:1px solid #999}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="bar">
+  <div class="bar-in">
+    <h1 id="barTitle"></h1>
+    <button type="button" id="btnHome">🏠 Accueil &amp; niveau</button>
+    <button type="button" id="btnA11y" aria-haspopup="dialog">⚙ Affichage &amp; lecture</button>
+    <button type="button" id="btnSave">💾 Sauvegarder</button>
+    <button type="button" id="btnExport">📤 Exporter</button>
+  </div>
+  <nav class="steps" id="steps" aria-label="Progression dans l’activité"></nav>
+</header>
+<main id="main"><div id="app"></div></main>
+<div aria-live="polite" class="sr" id="live"></div>
+<div id="pop" class="pop" role="dialog" aria-labelledby="popTerm" hidden>
+  <button type="button" class="popclose" id="popClose" aria-label="Fermer la définition">✕</button>
+  <p class="popterm" id="popTerm"></p><p class="popdef" id="popDef"></p><div id="popTTS"></div>
+</div>
+<dialog id="dlgA11y" aria-labelledby="a11yTitle"><div class="dlg">
+  <h2 id="a11yTitle">Affichage et lecture</h2>
+  <p class="hint-note">Ces réglages sont enregistrés sur cet ordinateur. Ils ne modifient pas ton travail.</p>
+  <fieldset><legend>Taille du texte</legend><div class="seg" id="segSize" role="group">
+    <button type="button" data-v="15">Petit</button><button type="button" data-v="17">Normal</button>
+    <button type="button" data-v="20">Grand</button><button type="button" data-v="24">Très grand</button></div></fieldset>
+  <fieldset><legend>Confort de lecture</legend><div class="seg" id="segRead" role="group">
+    <button type="button" data-k="dys" aria-pressed="false">Police espacée (dys)</button>
+    <button type="button" data-k="lh" aria-pressed="false">Interligne large</button>
+    <button type="button" data-k="nomo" aria-pressed="false">Sans animation</button></div></fieldset>
+  <fieldset><legend>Couleurs</legend><div class="seg" id="segTheme" role="group">
+    <button type="button" data-v="light">Clair</button><button type="button" data-v="dark">Sombre</button>
+    <button type="button" data-v="contrast">Contraste élevé</button></div></fieldset>
+  <fieldset><legend>Lecture à voix haute</legend><div class="seg" id="segTTS" role="group">
+    <button type="button" data-k="tts" aria-pressed="false">Afficher les boutons « Écouter »</button></div>
+    <p class="hint-note" id="ttsNote" style="margin:.5em 0 0"></p></fieldset>
+  <div class="row"><span class="spacer"></span><button type="button" class="b primary" id="a11yClose">Fermer</button></div>
+</div></dialog>
+<dialog id="dlgExport" aria-labelledby="exTitle"><div class="dlg">
+  <h2 id="exTitle">Exporter mon travail</h2>
+  <p class="hint-note">Ton travail est enregistré automatiquement sur cet ordinateur. Pour le rendre, choisis une option. Le fichier .json te permet de reprendre ton travail plus tard, ou sur un autre ordinateur, depuis la page d’accueil.</p>
+  <div class="row" style="flex-direction:column;align-items:stretch">
+    <button type="button" class="b primary" id="exDocx">⬇ Télécharger en Word (.docx)</button>
+    <button type="button" class="b" id="exJson">💾 Sauvegarder mon travail (.json)</button>
+    <button type="button" class="b" id="exCopy">📋 Copier mon travail (pour le coller dans Éléa)</button>
+    <button type="button" class="b" id="exPrint">🖨 Imprimer / enregistrer en PDF</button>
+  </div>
+  <div class="row"><span class="spacer"></span><button type="button" class="b" id="exClose">Fermer</button></div>
+</div></dialog>
+
+<script>
+"use strict";
+const el = (t,a={},...k)=>{ const n=document.createElement(t);
+  for(const [p,v] of Object.entries(a)){
+    if(p==="class") n.className=v; else if(p==="html") n.innerHTML=v; else if(p==="text") n.textContent=v;
+    else if(p==="value") n.value=(v==null?"":v); else if(p==="checked") n.checked=!!v;
+    else if(p.startsWith("on")) n.addEventListener(p.slice(2),v);
+    else if(v!==null&&v!==false&&v!==undefined) n.setAttribute(p,v===true?"":v);
+  }
+  k.flat().forEach(c=>{ if(c==null||c===false) return; n.appendChild(typeof c==="string"?document.createTextNode(c):c); });
+  return n; };
+</script>
+<script>
+"use strict";
+/* ======================= DONNÉES DE L’ACTIVITÉ ======================= */
+/* ===== Activité : L'ordre public et la dignité — l'affaire du « lancer de nain » ===== */
+const ETAPES_AFF = [
+ ["Automne 1991","Une discothèque de Morsang-sur-Orge (Essonne) annonce une soirée « lancer de nain » : des clients doivent lancer le plus loin possible, sur un matelas, un homme atteint de nanisme, équipé d’un casque et d’un harnais."],
+ ["25 octobre 1991","Le maire de la commune prend un **arrêté** qui interdit le spectacle."],
+ ["25 février 1992","L’organisateur et l’homme lancé, Manuel Wackenheim, contestent. Le **tribunal administratif** de Versailles leur donne raison : il annule l’arrêté et condamne la commune à leur verser 10 000 francs."],
+ ["27 octobre 1995","La commune fait appel. Le **Conseil d’État**, plus haute juridiction administrative, juge au contraire que l’interdiction était **légale** : le spectacle porte atteinte à la **dignité de la personne humaine**."],
+ ["2002","M. Wackenheim porte l’affaire devant le Comité des droits de l’homme des Nations unies, qui juge lui aussi que l’interdiction n’était pas discriminatoire et pouvait se justifier par la dignité humaine."]
+];
+const ARGS = [
+ ["Le spectacle est dangereux pour la personne lancée",0],
+ ["Lancer une personne comme un objet la rabaisse et porte atteinte à sa dignité",0],
+ ["Le spectacle se moque des personnes atteintes de nanisme",0],
+ ["La personne lancée est volontaire et payée : c’est son métier",1],
+ ["Des mesures de sécurité ont été prises (casque, matelas)",1],
+ ["Ce spectacle ne gêne ni les voisins ni la circulation",1]
+];
+const COMPOS = ["Sécurité","Tranquillité","Salubrité","Dignité humaine"];
+const CAS_OP = [
+ ["Le maire interdit l’accès à un immeuble qui menace de s’effondrer",0],
+ ["Le maire limite la musique amplifiée après 22 heures",1],
+ ["Le préfet interdit de jeter des déchets dans une rivière",2],
+ ["Le maire interdit un spectacle où l’on se moque de personnes handicapées en les exhibant",3],
+ ["Le préfet interdit une manifestation où des violences graves sont annoncées",0],
+ ["Le maire interdit les feux d’artifice dans la forêt pendant une sécheresse",0],
+ ["Le maire impose de ramasser les déjections de son chien sur les trottoirs",2],
+ ["Le maire interdit les klaxons répétés devant l’hôpital",1]
+];
+const PROP = [
+ ["Interdire une seule manifestation où des violences graves sont annoncées",0],
+ ["Interdire toutes les manifestations de la ville pendant un an",1],
+ ["Interdire la musique forte dans un parc entre 22 h et 7 h",0],
+ ["Interdire à tous les jeunes de se réunir dans la ville, jour et nuit, toute l’année",1],
+ ["Fermer un pont pendant les travaux de réparation",0],
+ ["Interdire la conférence d’un écrivain alors qu’il suffirait de quelques policiers pour éviter les incidents",1]
+];
+
+const LEX = {
+ "ordre public":"Conditions de la vie en société que les autorités doivent garantir : sécurité, tranquillité, salubrité et respect de la dignité humaine.",
+ "arrêté":"Décision écrite prise par un maire ou un préfet, qui s’impose à tous sur son territoire.",
+ "maire":"Élu à la tête de la commune. Il est chargé de maintenir l’ordre public dans sa commune (pouvoir de police).",
+ "préfet":"Représentant de l’État dans le département. Il peut lui aussi prendre des mesures d’ordre public.",
+ "tribunal administratif":"Juridiction qui juge les conflits entre les personnes et l’administration, par exemple une décision d’un maire.",
+ "Conseil d’État":"Plus haute juridiction de la justice administrative. Il juge en dernier recours les décisions de l’administration.",
+ "dignité de la personne humaine":"Respect dû à toute personne, du seul fait qu’elle est un être humain. Personne ne doit être traité comme un objet.",
+ "dignité humaine":"Respect dû à toute personne, du seul fait qu’elle est un être humain. Personne ne doit être traité comme un objet.",
+ "nanisme":"Maladie qui entraîne une très petite taille. On dit « une personne atteinte de nanisme » ou « une personne de petite taille ».",
+ "sécurité":"Absence de danger pour les personnes et les biens (accidents, violences, catastrophes…).",
+ "tranquillité":"Absence de troubles et de nuisances, comme le bruit ou les attroupements gênants.",
+ "salubrité":"Hygiène et santé publiques : propreté, eau potable, lutte contre les maladies…",
+ "proportionnée":"Adaptée au danger : ni plus forte, ni plus longue que nécessaire.",
+ "liberté du commerce et de l’industrie":"Liberté d’exercer l’activité professionnelle ou commerciale de son choix.",
+ "Comité des droits de l’homme":"Groupe d’experts des Nations unies qui vérifie que les États respectent le Pacte international relatif aux droits civils et politiques.",
+ "consentement":"Accord donné librement par une personne.",
+ "légale":"Conforme à la loi.",
+ "police municipale":"Ici : le pouvoir du maire de prendre des mesures pour maintenir l’ordre public dans la commune (et pas seulement les agents de police municipale).",
+ "État de droit":"État dans lequel tous, y compris les autorités, doivent respecter le droit, sous le contrôle de juges indépendants."
+};
+
+const CFG = {
+ key:"emc4e.ordrepublic.v1", actId:"ordrepublic4e", fichier:"Ordre_public",
+ titre:"L’ordre public et la dignité : l’affaire du « lancer de nain »",
+ sousTitre:"EMC 4ᵉ — Chapitre 5 : L’État de droit et les libertés — Activité",
+ problematique:"peut-on limiter la liberté d’une personne, même lorsqu’elle est d’accord, au nom de l’ordre public ?",
+ niveaux:[
+  ["decouverte","🏛 Habitant","Moins de choix dans les questions, des aides et un texte final à trous."],
+  ["parcours","🏛🏛 Conseiller municipal","Le niveau attendu en 4ᵉ. Un avis argumenté à rédiger avec des débuts de phrases."],
+  ["expert","🏛🏛🏛 Juge","Des questions en plus et un avis argumenté à rédiger seul, avec une nuance."]
+ ],
+ accueil:()=>[
+  P("Un homme est volontaire et payé pour un spectacle. Personne n’est blessé, personne ne se plaint. Le maire peut-il pourtant l’interdire ? En 1995, la justice a dû répondre à cette question. Sa réponse est devenue l’une des décisions les plus célèbres du droit français."),
+  el("div",{class:"alerte"}, rich("**Un mot sur le vocabulaire :** « lancer de nain » est le nom qu’on donnait à ce spectacle, et celui qu’utilise la décision de justice. Le mot « nain » est aujourd’hui ressenti comme blessant : on dit « une personne atteinte de **nanisme** » ou « une personne de petite taille »."))
+ ],
+ missions:[
+  {k:"m1",n:"Étape 1",t:"L’affaire : du spectacle au Conseil d’État",col:"var(--red)",
+   doc:()=>[docBox("📜 Document 1 — L’affaire de Morsang-sur-Orge (1991-2002)","var(--red)",[
+     el("ul",{style:"list-style:none;padding:0"}, ETAPES_AFF.map(([d,t])=>el("li",{style:"border-left:4px solid var(--red);padding:.3em .7em;margin:.45em 0;background:color-mix(in srgb,var(--red) 5%,var(--card));border-radius:0 8px 8px 0"}, el("b",{},d+" — "), rich(t)))),
+     el("p",{class:"src"},"Sources : Conseil d’État, Assemblée, 27 octobre 1995, Commune de Morsang-sur-Orge, n° 136727 ; conseil-etat.fr, « Les grandes décisions du Conseil d’État ».")],
+     "L’affaire de Morsang-sur-Orge. "+ETAPES_AFF.map(([d,t])=>d+" : "+t.replace(/\*\*/g,"")).join(" "))]},
+  {k:"m2",n:"Étape 2",t:"Qu’est-ce que l’ordre public ?",col:"var(--navy)",
+   doc:()=>[docBox("📄 Document 2 — Le maire, gardien de l’ordre public","var(--navy)",[
+     lawBox("Code général des collectivités territoriales, article L. 2212-2",["« La police municipale a pour objet d’assurer le bon ordre, la sûreté, la sécurité et la salubrité publiques. »"]),
+     P("**En clair :** le maire peut prendre des mesures pour protéger la **sécurité**, la **tranquillité** et la **salubrité** de tous. Ce sont les composantes traditionnelles de l’**ordre public**.")],
+     "Code général des collectivités territoriales. La police municipale a pour objet d’assurer le bon ordre, la sûreté, la sécurité et la salubrité publiques."),
+    docBox("⚖ Document 3 — Ce qu’a jugé le Conseil d’État le 27 octobre 1995","var(--navy)",[
+     lawBox("Extrait de la décision",["« Le respect de la dignité de la personne humaine est une des composantes de l’ordre public. »",
+       "Le maire peut donc interdire un spectacle qui porte atteinte à la dignité humaine, **même si des mesures de sécurité ont été prises** et **même si la personne lancée est d’accord et payée**."]),
+     P("**Pourquoi c’est important :** pour la première fois, le juge ajoute la **dignité humaine** aux trois composantes traditionnelles de l’ordre public. La dignité ne protège pas seulement une personne : elle protège l’idée que tous les êtres humains méritent le respect.")],
+     "Le Conseil d’État, le 27 octobre 1995 : le respect de la dignité de la personne humaine est une des composantes de l’ordre public. Le maire peut interdire un spectacle qui y porte atteinte, même si la personne est d’accord.")]},
+  {k:"m3",n:"Étape 3",t:"Une limite proportionnée… ou excessive ?",col:"var(--green)",
+   doc:()=>[docBox("📄 Document 4 — Une limite à la liberté doit être proportionnée","var(--green)",[
+     P("Dans un **État de droit**, la liberté est la règle et sa limitation l’exception. Une mesure d’ordre public n’est **légale** que si elle est :"),
+     UL(["**nécessaire** : il existe un vrai risque pour l’ordre public ;",
+         "**adaptée** : elle permet vraiment d’éviter ce risque ;",
+         "**proportionnée** : elle ne va pas plus loin que nécessaire (dans le temps, dans l’espace, pour les personnes concernées)."]),
+     el("div",{class:"aidebox"}, rich("**Un exemple célèbre :** en 1933, le maire de Nevers avait interdit la conférence d’un écrivain parce qu’il craignait des incidents. Le Conseil d’État a **annulé** cette interdiction : quelques policiers suffisaient à maintenir l’ordre (arrêt Benjamin, 19 mai 1933).")),
+     P("Toute personne peut demander au **tribunal administratif** d’annuler une mesure qu’elle juge excessive : c’est ce qu’a fait M. Wackenheim en 1992.")],
+     "Une mesure d’ordre public doit être nécessaire, adaptée et proportionnée. En 1933, le Conseil d’État a annulé l’interdiction d’une conférence, car quelques policiers suffisaient à maintenir l’ordre.")]},
+  {k:"m4",n:"Étape 4",t:"Le débat : liberté ou dignité ?",col:"var(--purple)",
+   doc:()=>[docBox("🗣 Document 5 — Deux points de vue qui s’opposent","var(--purple)",[
+     el("div",{style:"display:grid;gap:.8em;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))"},
+      el("div",{class:"law",style:"margin:0"}, el("b",{},"🎤 Le point de vue de M. Wackenheim"),
+        UL(["C’était son **travail** : il gagnait sa vie et se sentait reconnu.","Il était **volontaire** : c’est à lui de décider ce qui est digne pour lui.","Après l’interdiction, il a perdu cet emploi. Il estimait que l’interdiction le **discriminait** à cause de sa petite taille."])),
+      el("div",{class:"law",style:"margin:0"}, el("b",{},"🏛 Le point de vue du maire et du Conseil d’État"),
+        UL(["Lancer une personne comme un objet porte atteinte à la **dignité humaine**, quoi qu’en pense la personne elle-même.","Le spectacle renvoie une image humiliante de toutes les personnes atteintes de **nanisme**.","La dignité fait partie de l’**ordre public** : elle protège la société tout entière, pas seulement une personne."]))),
+     el("p",{class:"src"},"D’après la décision du Conseil d’État (1995) et les constatations du Comité des droits de l’homme des Nations unies (Wackenheim c. France, 2002).")],
+     "Deux points de vue. Pour M. Wackenheim, c’était son travail, il était volontaire et l’interdiction le discriminait. Pour le maire et le Conseil d’État, lancer une personne comme un objet porte atteinte à la dignité humaine, qui fait partie de l’ordre public.")]}
+ ],
+ exos:(lvl)=>{
+  const D=lvl==="decouverte", X=lvl==="expert";
+  const avis={id:"op_avis",type:"avis",q:"Mon avis de départ : le maire avait-il le droit d’interdire ce spectacle ?",cats:["Oui","Non","Je ne sais pas encore"],
+   items:[["Le maire pouvait interdire le spectacle",null]],fb:"Tu compareras avec ton avis final dans le bilan. Changer d’avis en s’appuyant sur des arguments, c’est réfléchir."};
+  const o1a={id:"o1a",type:"qcm",q:"Qui a pris la décision d’interdire le spectacle ?",options:D?["Le maire de la commune","Le Conseil d’État","La police nationale"]:["Le maire de la commune","Le Conseil d’État","La police nationale","Le président de la République"],answer:0,
+   aides:["Relis la date du 25 octobre 1991."],fb:"Le maire est chargé de l’ordre public dans sa commune : il agit par arrêté."};
+  const o1b={id:"o1b",type:"order",q:"Remets les étapes de l’affaire dans l’ordre.",
+   items:["Le maire interdit le spectacle par un arrêté","Le tribunal administratif annule l’arrêté","Le Conseil d’État juge l’interdiction légale","Le Comité des droits de l’homme de l’ONU rejette la plainte de M. Wackenheim"],
+   aides:["Aide-toi des dates du document 1."],fb:"Une décision du maire, contrôlée par un premier juge, puis par la plus haute juridiction : c’est l’État de droit en action."};
+  const o1c={id:"o1c",type:"qcm",q:"Pourquoi le tribunal administratif avait-il d’abord donné tort au maire ?",
+   options:["Parce que la sécurité était assurée et que la personne lancée était volontaire","Parce que le maire n’avait pas le droit de prendre un arrêté","Parce que le spectacle avait déjà eu lieu"],answer:0,
+   aides:["Relis le document 3 : « même si… »."],fb:"Pour le premier juge, sans danger et sans victime, il n’y avait pas de trouble à l’ordre public. Le Conseil d’État a vu les choses autrement."};
+  const o1d={id:"o1d",type:"sort",q:"Classe les arguments : qui les défend ?",cats:["Pour l’interdiction","Contre l’interdiction"],items:D?[ARGS[1],ARGS[3],ARGS[4],ARGS[2]]:ARGS,
+   aides:["Pense à ce que dit le maire, puis à ce que dit l’organisateur du spectacle."],fb:"Chaque camp a des arguments sérieux : c’est ce qui rend l’affaire si intéressante."};
+  const o2a={id:"o2a",type:"sort",q:"Quelle composante de l’ordre public chaque mesure protège-t-elle ?",cats:COMPOS,items:D?CAS_OP.slice(0,4):CAS_OP,
+   aides:["Sécurité : un danger. Tranquillité : une gêne, du bruit. Salubrité : l’hygiène, la santé. Dignité : le respect dû à chaque être humain."],
+   fb:"Ce sont les quatre composantes de l’ordre public. La dignité a été ajoutée par le Conseil d’État en 1995."};
+  const o2b={id:"o2b",type:"qcm",q:"Qu’est-ce que la décision de 1995 a changé ?",
+   options:["Elle a ajouté la dignité humaine aux composantes de l’ordre public","Elle a interdit tous les spectacles","Elle a supprimé le pouvoir des maires"],answer:0,
+   aides:["Relis « Pourquoi c’est important » dans le document 3."],fb:"Depuis 1995, un maire peut interdire une activité qui porte atteinte à la dignité humaine, même sans danger ni trouble matériel."};
+  const o2c={id:"o2c",type:"qcm",q:"Pourquoi le consentement de M. Wackenheim ne suffit-il pas, selon le Conseil d’État ?",
+   options:["Parce que la dignité humaine protège la société tout entière, pas seulement une personne","Parce qu’il était mineur","Parce qu’il n’était pas payé"],answer:0,
+   aides:["Relis la dernière phrase du document 3."],fb:"La dignité n’est pas seulement un droit dont chacun dispose : c’est une valeur commune que les autorités doivent protéger."};
+  const o3a={id:"o3a",type:"sort",q:"Ces mesures sont-elles proportionnées ou excessives ?",cats:["Proportionnée","Excessive"],items:D?PROP.slice(0,4):PROP,
+   aides:["La mesure est-elle limitée dans le temps et dans l’espace ?","Existe-t-il un moyen moins contraignant d’éviter le risque ?"],
+   fb:"Une mesure générale et sans limite de temps est presque toujours excessive. La liberté reste la règle."};
+  const o3b={id:"o3b",type:"qcm",q:"Un habitant trouve qu’un arrêté de son maire limite trop sa liberté. Que peut-il faire ?",
+   options:["Demander au tribunal administratif d’annuler l’arrêté","Désobéir à l’arrêté","Rien : un maire décide seul","Saisir la CNIL"],answer:0,
+   aides:["Relis la dernière phrase du document 4.","Qu’a fait M. Wackenheim en 1992 ?"],fb:"Dans un État de droit, les décisions des autorités sont contrôlées par des juges indépendants."};
+  const o3c={id:"o3c",type:"qcm",q:"Dans l’affaire de Nevers (1933), pourquoi l’interdiction a-t-elle été annulée ?",
+   options:["Parce qu’il existait un moyen moins contraignant : quelques policiers suffisaient","Parce que les conférences sont toujours autorisées","Parce que le maire n’était pas élu"],answer:0,
+   aides:["Relis l’encadré « Un exemple célèbre »."],fb:"Interdire doit être le dernier recours : si l’on peut maintenir l’ordre autrement, l’interdiction est excessive."};
+  const o4a={id:"o4a",type:"multi",q:"Quelles libertés M. Wackenheim pouvait-il invoquer ? Coche tout ce qui convient.",
+   options:[["La liberté de travailler, d’exercer le métier de son choix",true],["La liberté de disposer de son propre corps",true],["Le droit de ne pas être discriminé",true],["La liberté de la presse",false]],
+   aides:["Relis le point de vue de M. Wackenheim."],fb:"L’affaire oppose de vraies libertés à la protection de la dignité : c’est un conflit entre deux valeurs."};
+  const o4b={id:"o4b",type:"open",q:"Choisis l’argument qui te semble le plus fort dans chaque camp, et explique pourquoi.",
+   aides:["Commence par : « Pour l’interdiction, l’argument le plus fort est… car… Contre l’interdiction, … »"],
+   fb:"Exemple : pour l’interdiction, l’argument le plus fort est que traiter une personne comme un objet atteint la dignité de toutes les personnes de petite taille. Contre, l’argument le plus fort est que c’était son choix et son travail : on peut se demander si c’est aux autorités de décider ce qui est digne pour lui."};
+  return {
+   m1:D?[avis,o1a,o1c,o1d]:X?[avis,o1a,o1b,o1c,o1d]:[avis,o1a,o1b,o1c,o1d],
+   m2:D?[o2a,o2b]:[o2a,o2b,o2c],
+   m3:D?[o3a,o3b]:X?[o3a,o3b,o3c]:[o3a,o3b,o3c],
+   m4:D?[o4a,o4b]:[o4a,o4b],
+   final:[]
+  };
+ },
+ final:{
+  court:"Mon avis",
+  titre:"Je rédige mon avis argumenté : « Le maire avait-il raison d’interdire le spectacle ? »",
+  but:"Ton texte doit présenter les arguments des deux camps, puis ton avis personnel justifié. Il n’y a pas de bonne réponse obligatoire : ce qui compte, c’est la qualité de tes arguments.",
+  sousTitre:"Mon avis argumenté",
+  banque:"arrêté • volontaire • dignité • ordre public • Conseil d’État • sécurité • proportionnée • juge",
+  trous:[["En 1991, le maire de Morsang-sur-Orge interdit un spectacle par un ","t1","."],
+         ["L’homme lancé est ","t2"," et payé : il défend sa liberté de travailler."],
+         ["Mais pour le maire, le spectacle porte atteinte à la ","t3"," humaine."],
+         ["En 1995, le ","t4"," juge que la dignité fait partie de l’","t5","."],
+         ["L’ordre public comprend aussi la ","t6",", la tranquillité et la salubrité."],
+         ["Une interdiction doit toujours être ","t7",", et un ","t8"," peut la contrôler."]],
+  libre:"À toi : le maire avait-il raison ? Donne ton avis et un argument pour le justifier. Selon moi…",
+  consigneParcours:"Écris une ou deux phrases après chaque début. Mis bout à bout, tu obtiendras ton avis argumenté.",
+  amorces:[["a1","① Les faits","En 1991, à Morsang-sur-Orge, "],
+           ["a2","② Les arguments contre l’interdiction","Ceux qui contestent l’interdiction expliquent que "],
+           ["a3","③ Les arguments pour l’interdiction","Mais le maire et le Conseil d’État estiment que "],
+           ["a4","④ Mon avis","Selon moi, le maire avait raison / tort, car "],
+           ["a5","⑤ Ce que j’en retiens sur l’ordre public","Cette affaire montre que l’ordre public "]],
+  consigneExpert:"Rédige un avis argumenté de 12 à 15 lignes. Présente les faits, les arguments des deux camps (au moins deux chacun), puis ton avis justifié. Termine par une nuance : jusqu’où les autorités peuvent-elles aller au nom de la dignité ?",
+  planExpert:"① les faits et la question posée — ② les arguments contre l’interdiction — ③ les arguments pour l’interdiction et la décision de 1995 — ④ ton avis justifié — ⑤ une nuance : le risque d’imposer à quelqu’un ce qui est « digne », et le contrôle du juge (proportionnalité).",
+  mots:["ordre public","dignité","arrêté","maire","Conseil d’État","liberté","consentement","proportionnée","sécurité","État de droit"],
+  motsMin:120
+ },
+ bilanExtra:()=>{
+  const r=(S.rep.op_avis||{})[0];
+  return [el("h3",{},"Mon avis de départ"), P(r!==undefined?"Au début de l’activité, à la question « le maire pouvait-il interdire le spectacle ? », tu as répondu : **"+["Oui","Non","Je ne sais pas encore"][r]+"**. Compare avec ton avis argumenté ci-dessous : as-tu changé d’avis ? Pourquoi ?":"Tu n’as pas donné d’avis de départ.")];
+ },
+ retenir:[
+  "L’**ordre public**, ce sont les conditions de la vie en société que les autorités doivent garantir : **sécurité**, **tranquillité**, **salubrité** et, depuis 1995, **dignité de la personne humaine**.",
+  "Le **maire** et le **préfet** peuvent limiter une liberté pour maintenir l’ordre public, par exemple par un **arrêté**.",
+  "En 1995, dans l’affaire du « lancer de nain », le **Conseil d’État** juge qu’un maire peut interdire un spectacle qui porte atteinte à la **dignité humaine**, même si la personne est d’accord et qu’il n’y a pas de danger.",
+  "Une limite à une liberté doit être **nécessaire et proportionnée** : la liberté reste la règle, la limitation l’exception.",
+  "Dans un **État de droit**, ces décisions sont **contrôlées par le juge** : toute personne peut demander au tribunal administratif d’annuler une mesure excessive."
+ ]
+};
+
+</script>
+<script>
+"use strict";
+/* ======================= MOTEUR (commun aux activités) ======================= */
+const KEY = CFG.key, KEYA11Y = "emc4e.a11y", ACT_ID = CFG.actId;
+const LEXKEYS = Object.keys(LEX).sort((a,b)=>b.length-a.length);
+const LEXRE = new RegExp("(?<![A-Za-zÀ-ÖØ-öø-ÿ])("+LEXKEYS.map(k=>k.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")).join("|")+")(?![A-Za-zÀ-ÖØ-öø-ÿ])","gi");
+let LEXSEEN = {};
+function resetLex(){ LEXSEEN = {}; }
+function wrapLex(txt){
+  const frag = document.createDocumentFragment(); let last=0, m; LEXRE.lastIndex=0;
+  while((m = LEXRE.exec(txt)) !== null){
+    const key = LEXKEYS.find(k=>k.toLowerCase()===m[0].toLowerCase());
+    if(!key || LEXSEEN[key]) continue; LEXSEEN[key]=1;
+    frag.appendChild(document.createTextNode(txt.slice(last,m.index)));
+    frag.appendChild(el("button",{class:"lex",type:"button","data-term":key,"aria-pressed":"false",
+      "aria-label":m[0]+" : afficher la définition"}, m[0]));
+    last = m.index+m[0].length;
+  }
+  frag.appendChild(document.createTextNode(txt.slice(last))); return frag;
+}
+/* Texte avec **gras** + lexique */
+function rich(txt){
+  const f=document.createDocumentFragment();
+  String(txt).split("**").forEach((part,i)=>{ if(!part) return;
+    if(i%2) f.appendChild(el("b",{},wrapLex(part))); else f.appendChild(wrapLex(part)); });
+  return f;
+}
+const P = (txt,attrs)=>el("p",attrs||{},rich(txt));
+const UL = (items)=>el("ul",{},items.map(t=>el("li",{},rich(t))));
+
+let S = { nom:"", niveau:"parcours", ecran:"accueil", rep:{}, val:{}, aide:{}, txt:{}, maj:null };
+let EX = CFG.exos("parcours");
+const LVLS = ["decouverte","parcours","expert"];
+function save(quiet){ S.maj=new Date().toISOString();
+  try{ localStorage.setItem(KEY,JSON.stringify(S)); if(!quiet) toast("Travail enregistré"); }
+  catch(e){ if(!quiet) toast("Impossible d’enregistrer sur cet ordinateur"); } }
+function load(){ try{ const r=localStorage.getItem(KEY); return r?JSON.parse(r):null; }catch(e){ return null; } }
+function toast(m){ const d=document.createElement("div"); d.className="toast"; d.textContent=m;
+  document.body.appendChild(d); setTimeout(()=>d.remove(),2200); document.getElementById("live").textContent=m; }
+function nomFichier(ext){ return CFG.fichier+"_"+(S.nom||"eleve").replace(/[^\w\-]+/g,"_")+ext; }
+
+function importBloc(){
+  const inp = el("input",{type:"file",accept:".json,application/json",style:"display:none","aria-label":"Choisir le fichier de sauvegarde",
+    onchange:(e)=>{ const fl=e.target.files&&e.target.files[0]; if(fl) importerJSON(fl); e.target.value=""; }});
+  return el("div",{class:"aidebox",style:"margin-top:16px"}, el("b",{},"Tu as déjà commencé cette activité ? "),
+    "Charge le fichier .json que tu as sauvegardé pour reprendre là où tu t’étais arrêté.",
+    el("div",{class:"row",style:"margin-top:8px"},
+      el("button",{class:"b",type:"button",onclick:()=>inp.click()},"📂 Reprendre mon travail (.json)"), inp));
+}
+function importerJSON(fl){
+  const r=new FileReader();
+  r.onload=()=>{ let o; try{ o=JSON.parse(r.result); }catch(e){ toast("Ce fichier n’est pas lisible : choisis le fichier .json de ta sauvegarde."); return; }
+    if(!o||typeof o!=="object"||!o.travail||typeof o.travail!=="object"){ toast("Ce fichier ne contient pas de sauvegarde d’activité."); return; }
+    if(o.activite!==ACT_ID){ toast("Ce fichier correspond à une autre activité : choisis la bonne sauvegarde."); return; }
+    S=Object.assign({ nom:"", niveau:"parcours", ecran:"accueil", rep:{}, val:{}, aide:{}, txt:{}, maj:null }, o.travail);
+    ["rep","val","aide","txt"].forEach(k=>{ if(!S[k]||typeof S[k]!=="object") S[k]={}; });
+    if(!LVLS.includes(S.niveau)) S.niveau="parcours";
+    if(!["accueil","bilan","final"].includes(S.ecran) && !ORDRE().some(m=>m.k===S.ecran)) S.ecran="accueil";
+    EX=CFG.exos(S.niveau); save(true); render(); window.scrollTo(0,0);
+    toast("Travail de "+(S.nom||"l’élève")+" rechargé : tu peux continuer."); };
+  r.onerror=()=>toast("Impossible de lire ce fichier."); r.readAsText(fl);
+}
+
+let ttsOn=false;
+function speakBtn(getText){
+  const b=el("button",{class:"speak",type:"button","aria-label":"Écouter ce texte"},"🔊 Écouter");
+  b.hidden=!ttsOn;
+  b.addEventListener("click",()=>{ if(!("speechSynthesis" in window)){ toast("La lecture audio n’est pas disponible ici"); return; }
+    const sp=window.speechSynthesis; if(sp.speaking){ sp.cancel(); b.textContent="🔊 Écouter"; return; }
+    const u=new SpeechSynthesisUtterance(typeof getText==="function"?getText():getText); u.lang="fr-FR"; u.rate=.92;
+    u.onend=()=>{ b.textContent="🔊 Écouter"; }; b.textContent="⏹ Arrêter"; sp.speak(u); });
+  b.dataset.tts="1"; return b;
+}
+function refreshTTS(){ document.querySelectorAll('[data-tts="1"]').forEach(b=>b.hidden=!ttsOn); }
+function docBox(titre,color,kids,texteBrut){
+  return el("div",{}, el("h3",{style:"color:"+color+";display:flex;align-items:center;gap:.4em;flex-wrap:wrap"},
+    titre, texteBrut?speakBtn(texteBrut):null), el("div",{class:"doc",style:"border-color:"+color}, kids));
+}
+function lawBox(ref,lines){ return el("div",{class:"law"}, el("div",{class:"ref"},ref), ...lines.map(l=>Array.isArray(l)?UL(l):P(l))); }
+
+function aideBloc(ex){
+  if(!ex.aides||!ex.aides.length) return null;
+  const box=el("div",{class:"aide"}); const n=S.aide[ex.id]||0;
+  if(n<ex.aides.length) box.appendChild(el("button",{type:"button",onclick:()=>{ S.aide[ex.id]=n+1; save(true); render(); }},
+    n===0?"💡 J’ai besoin d’un indice":"💡 Encore un coup de pouce"));
+  else box.appendChild(el("span",{class:"hint-note"},"Tu as vu toutes les aides de cet exercice."));
+  ex.aides.forEach((a,i)=>{ if(i<n) box.appendChild(el("div",{class:"aidebox"}, el("b",{},i===0?"Indice : ":"Coup de pouce : "), a)); });
+  return box;
+}
+function fbBloc(ex){
+  const v=S.val[ex.id]; if(!v) return null;
+  if(ex.type==="avis") return el("div",{class:"fb neutral",role:"status"}, el("b",{},"✎ Avis enregistré. "), el("span",{},ex.fb||""));
+  if(ex.type==="open"){
+    if(!v.ok) return el("div",{class:"fb no",role:"status"}, el("b",{},"✘ Écris au moins une phrase complète avant de vérifier."));
+    return el("div",{class:"fb ok",role:"status"}, el("b",{},"✔ Réponse enregistrée. Compare avec cet exemple : "), el("span",{},ex.fb||""));
+  }
+  const c=v.ok?"ok":(v.part?"neutral":"no");
+  const t=v.ok?"✔ C’est juste. ":(v.part?"◐ Presque : certaines réponses sont justes. ":"✘ Ce n’est pas encore ça. ");
+  return el("div",{class:"fb "+c,role:"status"}, el("b",{},t), el("span",{},ex.fb||""));
+}
+function ordreMelange(ex,champ){
+  const n=ex[champ].length, idx=[...Array(n).keys()]; if(n<2) return idx;
+  let h=2166136261; const cle=ex.id+"|"+champ;
+  for(let i=0;i<cle.length;i++){ h^=cle.charCodeAt(i); h=Math.imul(h,16777619)>>>0; }
+  const rnd=()=>{ h^=h<<13; h>>>=0; h^=h>>>17; h^=h<<5; h>>>=0; return h/4294967296; };
+  for(let k=0;k<8;k++) rnd();
+  for(let e=0;e<3&&idx.every((x,i)=>x===i);e++) for(let i=n-1;i>0;i--){ const j=Math.floor(rnd()*(i+1)); [idx[i],idx[j]]=[idx[j],idx[i]]; }
+  return idx;
+}
+function renderEx(ex){
+  const box=el("div",{class:"ex"}); box.appendChild(el("p",{class:"qtext"}, ex.q, speakBtn(()=>ex.q)));
+  const v=S.val[ex.id];
+  if(ex.type==="order"){
+    if(!Array.isArray(S.rep[ex.id])||S.rep[ex.id].length!==ex.items.length){
+      const idx=ex.items.map((_,i)=>i); for(let i=idx.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [idx[i],idx[j]]=[idx[j],idx[i]]; }
+      S.rep[ex.id]=idx; }
+    S.rep[ex.id].forEach((it,pos)=>{ const txt=ex.items[it]; let cls="item"; if(v) cls+=(it===pos?" good":" bad");
+      box.appendChild(el("div",{class:cls}, el("span",{class:"txt"},txt), el("span",{class:"ord"},
+        el("button",{type:"button","aria-label":"Monter : "+txt,disabled:pos===0,onclick:()=>{ const a=S.rep[ex.id]; [a[pos-1],a[pos]]=[a[pos],a[pos-1]]; delete S.val[ex.id]; save(true); render(); }},"▲"),
+        el("button",{type:"button","aria-label":"Descendre : "+txt,disabled:pos===S.rep[ex.id].length-1,onclick:()=>{ const a=S.rep[ex.id]; [a[pos+1],a[pos]]=[a[pos],a[pos+1]]; delete S.val[ex.id]; save(true); render(); }},"▼")))); });
+  }
+  if(ex.type==="qcm"){
+    ordreMelange(ex,"options").forEach(i=>{ const o=ex.options[i], sel=S.rep[ex.id]===i; let cls="opt";
+      if(v){ if(i===ex.answer) cls+=" good"; else if(sel) cls+=" bad"; } const id=ex.id+"_"+i;
+      box.appendChild(el("label",{class:cls,for:id}, el("input",{type:"radio",name:ex.id,id:id,checked:sel,
+        onchange:()=>{ S.rep[ex.id]=i; delete S.val[ex.id]; save(true); render(); }}), el("span",{},o),
+        v&&i===ex.answer?el("span",{class:"mark"},"✔ réponse"):(v&&sel?el("span",{class:"mark"},"✘"):null))); });
+  }
+  if(ex.type==="multi"){
+    if(!S.rep[ex.id]) S.rep[ex.id]=[];
+    ordreMelange(ex,"options").forEach(i=>{ const [o,bon]=ex.options[i], sel=S.rep[ex.id].includes(i); let cls="opt";
+      if(v){ if(bon) cls+=" good"; else if(sel) cls+=" bad"; } const id=ex.id+"_"+i;
+      box.appendChild(el("label",{class:cls,for:id}, el("input",{type:"checkbox",id:id,checked:sel,
+        onchange:(e)=>{ const a=S.rep[ex.id]; if(e.target.checked){ if(!a.includes(i)) a.push(i); } else S.rep[ex.id]=a.filter(x=>x!==i);
+          delete S.val[ex.id]; save(true); render(); }}), el("span",{},o),
+        v&&bon?el("span",{class:"mark"},"✔ à cocher"):(v&&sel?el("span",{class:"mark"},"✘"):null))); });
+  }
+  if(ex.type==="sort"||ex.type==="avis"){
+    if(!S.rep[ex.id]) S.rep[ex.id]={};
+    (ex.type==="avis"?ex.items.map((_,i)=>i):ordreMelange(ex,"items")).forEach(i=>{ const [txt,bon]=ex.items[i], cur=S.rep[ex.id][i];
+      let cls="item"; if(v&&ex.type==="sort") cls+=(cur===bon?" good":" bad");
+      const btns=ex.cats.map((c,ci)=>el("button",{class:"mini",type:"button","aria-pressed":cur===ci?"true":"false","aria-label":c+" pour : "+txt,
+        onclick:()=>{ S.rep[ex.id][i]=ci; delete S.val[ex.id]; save(true); render(); }},c));
+      box.appendChild(el("div",{class:cls}, el("span",{class:"txt"},txt), ...btns,
+        v&&ex.type==="sort"?el("span",{class:"mark"},cur===bon?"✔":"✘ → "+ex.cats[bon]):null)); });
+  }
+  if(ex.type==="open"){
+    box.appendChild(el("textarea",{style:"min-height:6em","aria-label":ex.q,value:S.rep[ex.id]||"",
+      oninput:(e)=>{ S.rep[ex.id]=e.target.value; delete S.val[ex.id]; save(true); }}));
+  }
+  const fb=fbBloc(ex); if(fb) box.appendChild(fb);
+  const ai=aideBloc(ex); if(ai) box.appendChild(ai);
+  box.appendChild(el("div",{class:"row"},
+    el("button",{class:"b primary",type:"button",onclick:()=>verifier(ex)}, ex.type==="avis"?(v?"Modifier mon avis":"Enregistrer mon avis"):(v?"Revérifier":"Vérifier ma réponse")),
+    v&&!v.ok&&ex.type!=="avis"?el("button",{class:"b",type:"button",onclick:()=>{ delete S.val[ex.id]; save(true); render(); }},"Recommencer"):null));
+  return box;
+}
+function verifier(ex){
+  let ok=false, part=false;
+  if(ex.type==="order"){ const a=S.rep[ex.id]||[]; ok=a.every((x,i)=>x===i); part=!ok&&a.some((x,i)=>x===i); }
+  if(ex.type==="qcm") ok=S.rep[ex.id]===ex.answer;
+  if(ex.type==="multi"){ const a=S.rep[ex.id]||[]; const bons=ex.options.map((o,i)=>o[1]?i:-1).filter(i=>i>=0);
+    ok=bons.every(i=>a.includes(i))&&a.every(i=>bons.includes(i)); part=!ok&&a.some(i=>bons.includes(i)); }
+  if(ex.type==="sort"){ const r=S.rep[ex.id]||{}; let n=0; ex.items.forEach(([t,b],i)=>{ if(r[i]===b) n++; }); ok=n===ex.items.length; part=!ok&&n>0; }
+  if(ex.type==="avis"){ const r=S.rep[ex.id]||{}; if(Object.keys(r).length<ex.items.length){ toast("Donne ton avis sur chaque ligne"); return; } ok=true; }
+  if(ex.type==="open") ok=String(S.rep[ex.id]||"").trim().length>=25;
+  S.val[ex.id]={ok,part}; save(true); render();
+  document.getElementById("live").textContent=ex.type==="avis"?"Avis enregistré":(ok?"Réponse juste":"Réponse à revoir");
+}
+function repTexte(ex){
+  const r=S.rep[ex.id];
+  if(ex.type==="order"&&Array.isArray(r)) return r.map(i=>ex.items[i]).join(" → ");
+  if(ex.type==="qcm"&&typeof r==="number") return ex.options[r];
+  if(ex.type==="multi"&&Array.isArray(r)) return r.map(i=>ex.options[i][0]).join(" / ")||"(rien de coché)";
+  if((ex.type==="sort"||ex.type==="avis")&&r) return ex.items.map(([t],i)=>t+" → "+(r[i]!==undefined?ex.cats[r[i]]:"?")).join(" | ");
+  if(r!==undefined&&r!==null&&r!=="") return String(r);
+  return "(pas de réponse)";
+}
+
+/* ---------- écrans ---------- */
+function ecranAccueil(){
+  const w=el("div",{}); const anc=load();
+  const c=el("div",{class:"card"}, el("h2",{},CFG.titre));
+  CFG.accueil().forEach(n=>c.appendChild(n));
+  c.appendChild(el("p",{class:"hint-note"},"Problématique de l’activité : "+CFG.problematique));
+  c.appendChild(el("label",{class:"fl",for:"nom"},CFG.labelNom||"Mon prénom et mon nom"));
+  c.appendChild(el("input",{type:"text",id:"nom",value:S.nom,placeholder:"Ex. : Camille Durand",oninput:(e)=>{ S.nom=e.target.value; save(true); }}));
+  c.appendChild(el("h3",{},"Je choisis mon parcours"));
+  c.appendChild(el("p",{class:"hint-note"},"Tu peux en changer à tout moment : tes réponses déjà validées sont conservées."));
+  c.appendChild(el("div",{class:"lvl"}, CFG.niveaux.map(([k,t,d])=>el("button",{type:"button","aria-pressed":S.niveau===k?"true":"false",
+    onclick:()=>{ S.niveau=k; EX=CFG.exos(k); save(true); render(); }}, el("b",{},t), el("span",{},d)))));
+  if(CFG.accueilApres) CFG.accueilApres().forEach(n=>c.appendChild(n));
+  c.appendChild(el("div",{class:"row"},
+    el("button",{class:"b primary",type:"button",onclick:()=>{ if(!S.nom.trim()){ toast("Écris d’abord ton prénom et ton nom"); document.getElementById("nom").focus(); return; }
+      if(CFG.pretADemarrer&&!CFG.pretADemarrer()) return;
+      goto(CFG.missions[0].k); }},CFG.boutonDemarrer||"Commencer l’enquête →"),
+    anc&&anc.nom?el("span",{class:"hint-note"},"Travail trouvé sur cet ordinateur : "+anc.nom):null));
+  c.appendChild(importBloc());
+  w.appendChild(c);
+  w.appendChild(el("div",{class:"card"}, el("h2",{},"Avant de commencer"),
+    el("p",{},"Le bouton ",el("b",{},"⚙ Affichage & lecture")," en haut permet d’agrandir le texte, d’espacer les lettres, de passer en mode sombre ou contrasté, et d’afficher des boutons pour écouter les documents à voix haute."),
+    el("p",{},"Les mots ",el("b",{},"soulignés en pointillés")," sont cliquables : ils affichent une définition."),
+    el("p",{},"Il n’y a pas de limite de temps et pas de note : tu peux recommencer autant de fois que tu veux.")));
+  return w;
+}
+function ecranMission(k){
+  resetLex();
+  const L=ORDRE(), m=L.find(x=>x.k===k), i=L.findIndex(x=>x.k===k);
+  const w=el("div",{});
+  const head=el("div",{class:"card"}, el("span",{class:"tag",style:"background:"+m.col}, m.n), el("h2",{},m.t));
+  if(m.doc) m.doc().forEach(n=>{ if(n) head.appendChild(n); });
+  w.appendChild(head);
+  const c=el("div",{class:"card"}, el("h2",{},"Travail à réaliser"));
+  (EX[k]||[]).forEach(ex=>c.appendChild(renderEx(ex)));
+  if(m.apres) m.apres().forEach(n=>{ if(n) c.appendChild(n); });
+  c.appendChild(el("div",{class:"row"},
+    el("button",{class:"b",type:"button",onclick:()=>goto(i>0?L[i-1].k:"accueil")},"← Précédent"),
+    el("span",{class:"spacer"}),
+    el("button",{class:"b primary",type:"button",onclick:()=>goto(i<L.length-1?L[i+1].k:"bilan")},i<L.length-1?"Suivant →":"Voir mon bilan →")));
+  w.appendChild(c); return w;
+}
+/* ---------- production finale ---------- */
+function ecranFinal(){
+  resetLex();
+  const F=CFG.final, D=S.niveau==="decouverte", X=S.niveau==="expert";
+  const w=el("div",{});
+  const c=el("div",{class:"card"}, el("span",{class:"tag",style:"background:var(--ochre)"},"Final"), el("h2",{},F.titre),
+    el("p",{class:"hint-note"},F.but));
+  (EX.final||[]).forEach(ex=>c.appendChild(renderEx(ex)));
+  c.appendChild(el("h3",{},F.sousTitre));
+  if(D){
+    c.appendChild(el("p",{},"Complète avec les mots de la boîte. Tu as toutes les réponses dans tes étapes."));
+    c.appendChild(el("div",{class:"aidebox"}, el("b",{},"Boîte à mots : "), F.banque));
+    F.trous.forEach(parts=>{ const p=el("p",{style:"line-height:2.6"});
+      parts.forEach(x=>{ if(/^t\d+$/.test(x)) p.appendChild(el("input",{type:"text",class:"inline","aria-label":"mot à compléter",value:S.txt[x]||"",oninput:(e)=>{ S.txt[x]=e.target.value; save(true); }}));
+        else p.appendChild(document.createTextNode(x)); }); c.appendChild(p); });
+    c.appendChild(el("label",{class:"fl",for:"libre"},F.libre));
+    c.appendChild(el("textarea",{id:"libre",style:"min-height:6em",value:S.txt.libre||"",oninput:(e)=>{ S.txt.libre=e.target.value; save(true); }}));
+  } else if(X){
+    c.appendChild(el("p",{},F.consigneExpert));
+    c.appendChild(el("div",{class:"aidebox"}, el("b",{},"Plan imposé : "), F.planExpert));
+    const ta=el("textarea",{id:"recit",style:"min-height:18em","aria-label":F.sousTitre,value:S.txt.recit||"",oninput:(e)=>{ S.txt.recit=e.target.value; maj(); save(true); }});
+    const cnt=el("p",{class:"hint-note"});
+    function maj(){ const n=(S.txt.recit||"").trim().split(/\s+/).filter(Boolean).length;
+      const m=F.mots.filter(x=>(S.txt.recit||"").toLowerCase().includes(x.toLowerCase()));
+      cnt.textContent=n+" mots • "+m.length+" / "+F.mots.length+" mots de vocabulaire employés : "+(m.join(", ")||"aucun pour l’instant"); }
+    c.appendChild(ta); c.appendChild(cnt); maj();
+  } else {
+    c.appendChild(el("p",{},F.consigneParcours));
+    c.appendChild(el("div",{class:"aidebox"}, el("b",{},"Mots à employer : "), F.mots.join(" • ")));
+    F.amorces.forEach(([id,lab,start])=>{ c.appendChild(el("label",{class:"fl",for:id},lab));
+      c.appendChild(el("textarea",{id:id,style:"min-height:4.5em","aria-label":lab,value:S.txt[id]!==undefined?S.txt[id]:start,oninput:(e)=>{ S.txt[id]=e.target.value; save(true); }})); });
+  }
+  c.appendChild(el("div",{class:"row"},
+    el("button",{class:"b",type:"button",onclick:()=>goto(CFG.missions[CFG.missions.length-1].k)},"← Précédent"),
+    el("span",{class:"spacer"}), el("button",{class:"b primary",type:"button",onclick:()=>goto(CFG.apres&&CFG.apres.length?CFG.apres[0].k:"bilan")},CFG.apres&&CFG.apres.length?"Suivant →":"Voir mon bilan →")));
+  w.appendChild(c); return w;
+}
+function redactionFaite(){
+  const F=CFG.final;
+  if(S.niveau==="decouverte"){ const n=Object.keys(S.txt).filter(k=>/^t\d+$/.test(k)&&String(S.txt[k]).trim()).length;
+    return n>=Math.ceil(F.trous.flat().filter(x=>/^t\d+$/.test(x)).length*0.75) && !!String(S.txt.libre||"").trim(); }
+  if(S.niveau==="expert") return String(S.txt.recit||"").trim().split(/\s+/).filter(Boolean).length>=F.motsMin;
+  return F.amorces.every(([id,,start])=>String(S.txt[id]||"").trim().length>start.trim().length+10);
+}
+function recitFinal(){
+  const F=CFG.final;
+  if(S.niveau==="decouverte") return F.trous.map(parts=>parts.map(x=>/^t\d+$/.test(x)?("["+(S.txt[x]||"…")+"]"):x).join("")).join("\n")+"\n"+F.libre+" "+(S.txt.libre||"…");
+  if(S.niveau==="expert") return S.txt.recit||"";
+  return F.amorces.map(([id,,start])=>S.txt[id]!==undefined?S.txt[id]:start).join("\n");
+}
+function ORDRE(){ return [...CFG.missions,{k:"final",n:"Final",t:CFG.final.court},...(CFG.apres||[])]; }
+function tousLesEx(){ const a=[]; Object.keys(EX).forEach(k=>(EX[k]||[]).forEach(ex=>a.push(ex))); return a; }
+function ecranBilan(){
+  const w=el("div",{}); let tot=0,bons=0;
+  tousLesEx().forEach(ex=>{ if(ex.type==="open"||ex.type==="avis") return; tot++; if(S.val[ex.id]&&S.val[ex.id].ok) bons++; });
+  const aides=Object.values(S.aide).reduce((a,b)=>a+b,0);
+  const c=el("div",{class:"card"}, el("h2",{},"Mon bilan"),
+    el("p",{}, el("b",{},bons+" exercices réussis sur "+tot+" (hors réponses rédigées)."), " ",
+      aides?("Tu as utilisé "+aides+" aide"+(aides>1?"s":"")+" : c’est une bonne façon de travailler, pas une triche."):"Tu n’as utilisé aucune aide."));
+  if(CFG.bilanExtra) CFG.bilanExtra().forEach(n=>c.appendChild(n));
+  c.appendChild(el("h3",{},"Ce que je dois retenir"));
+  c.appendChild(UL(CFG.retenir));
+  c.appendChild(el("h3",{},CFG.final.sousTitre));
+  c.appendChild(el("div",{class:"rep",style:"white-space:pre-wrap"}, recitFinal()||"(rien d’écrit pour l’instant)"));
+  c.appendChild(el("div",{class:"row"},
+    el("button",{class:"b",type:"button",onclick:()=>goto("final")},"← Modifier ma production"),
+    el("span",{class:"spacer"}), el("button",{class:"b primary",type:"button",onclick:()=>document.getElementById("dlgExport").showModal()},"📤 Exporter mon travail")));
+  w.appendChild(c); return w;
+}
+function goto(k){ S.ecran=k; save(true); render(); window.scrollTo(0,0);
+  const h=document.querySelector("#app h2"); if(h){ h.setAttribute("tabindex","-1"); h.focus(); } }
+function render(){
+  EX=CFG.exos(S.niveau);
+  document.getElementById("barTitle").textContent="";
+  document.getElementById("barTitle").append(CFG.titre, el("span",{},CFG.sousTitre));
+  const nav=document.getElementById("steps"); nav.textContent="";
+  ORDRE().forEach(m=>{
+    const exs=EX[m.k]||[];
+    const fini=m.k==="final"?(redactionFaite()&&exs.every(e=>S.val[e.id]&&S.val[e.id].ok))
+      :exs.length>0&&exs.every(e=>S.val[e.id]&&S.val[e.id].ok);
+    nav.appendChild(el("button",{type:"button",class:fini?"done":"","aria-current":S.ecran===m.k?"true":"false",onclick:()=>goto(m.k)},
+      el("b",{},(fini?"✔ ":"")+m.n), m.t.split(" :")[0]));
+  });
+  const app=document.getElementById("app"); app.textContent="";
+  if(S.ecran==="accueil") app.appendChild(ecranAccueil());
+  else if(S.ecran==="final") app.appendChild(ecranFinal());
+  else if(S.ecran==="bilan") app.appendChild(ecranBilan());
+  else app.appendChild(ecranMission(S.ecran));
+  refreshTTS();
+}
+
+/* ---------- accessibilité ---------- */
+let A={ size:17, dys:false, lh:false, nomo:false, theme:"light", tts:false };
+function applyA11y(){
+  const r=document.documentElement;
+  r.style.setProperty("--fs",A.size+"px"); r.style.setProperty("--lh",A.lh?"2.0":"1.6");
+  r.style.setProperty("--ls",A.dys?".045em":"0em"); r.style.setProperty("--ws",A.dys?".16em":"0em");
+  r.setAttribute("data-theme",A.theme); document.body.classList.toggle("dys",A.dys); document.body.classList.toggle("nomo",A.nomo);
+  ttsOn=A.tts; refreshTTS();
+  document.querySelectorAll("#segSize button").forEach(b=>b.setAttribute("aria-pressed",(+b.dataset.v===A.size)?"true":"false"));
+  document.querySelectorAll("#segTheme button").forEach(b=>b.setAttribute("aria-pressed",(b.dataset.v===A.theme)?"true":"false"));
+  document.querySelectorAll("#segRead button, #segTTS button").forEach(b=>b.setAttribute("aria-pressed",A[b.dataset.k]?"true":"false"));
+  try{ localStorage.setItem(KEYA11Y,JSON.stringify(A)); }catch(e){}
+}
+function initA11y(){
+  try{ const r=localStorage.getItem(KEYA11Y); if(r) A=Object.assign(A,JSON.parse(r)); }catch(e){}
+  document.querySelectorAll("#segSize button").forEach(b=>b.addEventListener("click",()=>{ A.size=+b.dataset.v; applyA11y(); }));
+  document.querySelectorAll("#segTheme button").forEach(b=>b.addEventListener("click",()=>{ A.theme=b.dataset.v; applyA11y(); }));
+  document.querySelectorAll("#segRead button, #segTTS button").forEach(b=>b.addEventListener("click",()=>{ A[b.dataset.k]=!A[b.dataset.k]; applyA11y(); }));
+  document.getElementById("ttsNote").textContent=("speechSynthesis" in window)?"Un bouton « Écouter » apparaîtra à côté de chaque document et de chaque consigne.":"La lecture à voix haute n’est pas disponible sur cet appareil.";
+  document.getElementById("btnA11y").addEventListener("click",()=>document.getElementById("dlgA11y").showModal());
+  document.getElementById("a11yClose").addEventListener("click",()=>document.getElementById("dlgA11y").close());
+  applyA11y();
+}
+
+/* ---------- export ---------- */
+const NIV=()=>Object.fromEntries(CFG.niveaux.map(([k,t])=>[k,t.replace(/^[^A-Za-zÀ-ÿ]+/,"")]));
+function sections(){
+  const out=[];
+  [...CFG.missions,{k:"final",n:"Final",t:CFG.final.titre},...(CFG.apres||[])].forEach(m=>{
+    const exs=EX[m.k]||[]; if(!exs.length) return;
+    out.push({titre:m.n+" — "+m.t, ex:exs.map(ex=>{ const v=S.val[ex.id];
+      return {q:ex.q, rep:repTexte(ex), st:ex.type==="avis"?"avis":(!v?"non vérifié":(v.ok?"juste":"à revoir")), aides:S.aide[ex.id]||0}; })});
+  });
+  return out;
+}
+function recapTexte(){
+  const L=[]; L.push(CFG.titre.toUpperCase()+" — travail de "+(S.nom||"(sans nom)"));
+  L.push("Parcours : "+NIV()[S.niveau]+"   •   Enregistré le "+new Date().toLocaleString("fr-FR")); L.push("");
+  sections().forEach(s=>{ L.push("— "+s.titre); s.ex.forEach(e=>{ L.push("   • "+e.q); L.push("     Réponse : "+e.rep+"   ["+e.st+"]"); if(e.aides) L.push("     Aides utilisées : "+e.aides); }); L.push(""); });
+  L.push("— "+CFG.final.sousTitre.toUpperCase()); L.push(recitFinal()||"(rien d’écrit)");
+  if(CFG.exportExtra) CFG.exportExtra().forEach(([t,lignes])=>{ L.push(""); L.push("— "+t.toUpperCase()); lignes.forEach(l=>L.push(l)); });
+  return L.join("\n");
+}
+const CRCT=(()=>{ const t=new Uint32Array(256); for(let n=0;n<256;n++){ let c=n; for(let k=0;k<8;k++) c=c&1?0xEDB88320^(c>>>1):c>>>1; t[n]=c>>>0; } return t; })();
+function crc32(buf){ let c=0xFFFFFFFF; for(let i=0;i<buf.length;i++) c=CRCT[(c^buf[i])&0xFF]^(c>>>8); return (c^0xFFFFFFFF)>>>0; }
+function zipStore(files){
+  const enc=new TextEncoder(); const loc=[],cen=[]; let off=0;
+  files.forEach(f=>{ const data=typeof f.data==="string"?enc.encode(f.data):f.data, name=enc.encode(f.name), crc=crc32(data);
+    const lh=new Uint8Array(30+name.length), d1=new DataView(lh.buffer);
+    d1.setUint32(0,0x04034b50,true); d1.setUint16(4,20,true); d1.setUint16(6,0x0800,true); d1.setUint32(14,crc,true); d1.setUint32(18,data.length,true); d1.setUint32(22,data.length,true); d1.setUint16(26,name.length,true); lh.set(name,30);
+    loc.push(lh,data);
+    const ch=new Uint8Array(46+name.length), d2=new DataView(ch.buffer);
+    d2.setUint32(0,0x02014b50,true); d2.setUint16(4,20,true); d2.setUint16(6,20,true); d2.setUint16(8,0x0800,true); d2.setUint32(16,crc,true); d2.setUint32(20,data.length,true); d2.setUint32(24,data.length,true); d2.setUint16(28,name.length,true); d2.setUint32(42,off,true); ch.set(name,46);
+    cen.push(ch); off+=lh.length+data.length; });
+  const cd=cen.reduce((a,b)=>a+b.length,0), eo=new Uint8Array(22), d3=new DataView(eo.buffer);
+  d3.setUint32(0,0x06054b50,true); d3.setUint16(8,files.length,true); d3.setUint16(10,files.length,true); d3.setUint32(12,cd,true); d3.setUint32(16,off,true);
+  const all=loc.concat(cen,[eo]); const out=new Uint8Array(all.reduce((a,b)=>a+b.length,0)); let p=0; all.forEach(a=>{ out.set(a,p); p+=a.length; }); return out;
+}
+function xe(s){ return String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])); }
+function wP(text,o){ o=o||{}; const f=o.font||"Calibri";
+  const rpr="<w:rPr><w:rFonts w:ascii='"+f+"' w:hAnsi='"+f+"'/>"+(o.b?"<w:b/>":"")+(o.i?"<w:i/>":"")+"<w:sz w:val='"+(o.sz||22)+"'/><w:szCs w:val='"+(o.sz||22)+"'/>"+(o.color?"<w:color w:val='"+o.color+"'/>":"")+"<w:lang w:val='fr-FR'/></w:rPr>";
+  const ppr="<w:pPr><w:spacing w:before='"+(o.before||0)+"' w:after='"+(o.after==null?100:o.after)+"'/>"+(o.ind?"<w:ind w:left='"+o.ind+"'/>":"")+(o.border?"<w:pBdr><w:bottom w:val='single' w:sz='8' w:space='4' w:color='"+o.border+"'/></w:pBdr>":"")+"</w:pPr>";
+  return "<w:p>"+ppr+"<w:r>"+rpr+"<w:t xml:space='preserve'>"+xe(text)+"</w:t></w:r></w:p>"; }
+function docxBytes(){
+  let b=wP(CFG.titre,{font:"Georgia",b:true,sz:34,color:"1B2F86",after:60});
+  b+=wP("Travail de "+(S.nom||"(sans nom)")+"  •  Parcours "+NIV()[S.niveau]+"  •  "+new Date().toLocaleString("fr-FR"),{i:true,sz:18,color:"535A72",after:240,border:"B3161B"});
+  sections().forEach(s=>{ b+=wP(s.titre,{font:"Georgia",b:true,sz:26,color:"B3161B",before:240,after:100});
+    s.ex.forEach(e=>{ b+=wP(e.q,{b:true,sz:21,after:40}); b+=wP("Réponse : "+e.rep,{sz:21,ind:360,after:30});
+      b+=wP("["+e.st+(e.aides?("  •  "+e.aides+" aide"+(e.aides>1?"s":"")+" utilisée"+(e.aides>1?"s":"")):"")+"]",{i:true,sz:17,color:"535A72",ind:360,after:140}); }); });
+  b+=wP(CFG.final.sousTitre,{font:"Georgia",b:true,sz:26,color:"B3161B",before:280,after:120});
+  (recitFinal()||"(rien d’écrit)").split("\n").forEach(l=>{ b+=wP(l,{sz:22,after:80}); });
+  if(CFG.exportExtra) CFG.exportExtra().forEach(([t,lignes])=>{ b+=wP(t,{font:"Georgia",b:true,sz:26,color:"B3161B",before:280,after:120}); lignes.forEach(l=>{ b+=wP(l,{sz:21,after:60}); }); });
+  const doc="<?xml version='1.0' encoding='UTF-8' standalone='yes'?><w:document xmlns:w='http://schemas.openxmlformats.org/wordprocessingml/2006/main'><w:body>"+b+
+    "<w:sectPr><w:pgSz w:w='11906' w:h='16838'/><w:pgMar w:top='1134' w:right='1134' w:bottom='1134' w:left='1134'/></w:sectPr></w:body></w:document>";
+  const ct="<?xml version='1.0' encoding='UTF-8' standalone='yes'?><Types xmlns='http://schemas.openxmlformats.org/package/2006/content-types'><Default Extension='rels' ContentType='application/vnd.openxmlformats-package.relationships+xml'/><Default Extension='xml' ContentType='application/xml'/><Override PartName='/word/document.xml' ContentType='application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml'/></Types>";
+  const rels="<?xml version='1.0' encoding='UTF-8' standalone='yes'?><Relationships xmlns='http://schemas.openxmlformats.org/package/2006/relationships'><Relationship Id='rId1' Type='http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument' Target='word/document.xml'/></Relationships>";
+  return zipStore([{name:"[Content_Types].xml",data:ct},{name:"_rels/.rels",data:rels},{name:"word/document.xml",data:doc}]);
+}
+async function telechargerBlob(blob,nom,msg){
+  try{ if(window.claude&&typeof window.claude.use==="function"){ const d=await window.claude.use("downloads"); if(d){ await d.save({filename:nom,data:blob}); toast(msg+" proposé au téléchargement"); return; } } }catch(e){}
+  try{ const u=URL.createObjectURL(blob); const a=document.createElement("a"); a.href=u; a.download=nom; document.body.appendChild(a); a.click(); a.remove(); setTimeout(()=>URL.revokeObjectURL(u),4000); toast(msg+" téléchargé"); }
+  catch(e){ toast("Téléchargement impossible : utilise « Copier » ou « Imprimer »"); }
+}
+async function copier(){ const t=recapTexte();
+  try{ await navigator.clipboard.writeText(t); toast("Travail copié : colle-le dans Éléa"); }
+  catch(e){ const ta=document.createElement("textarea"); ta.value=t; ta.style.position="fixed"; ta.style.left="-9999px"; document.body.appendChild(ta); ta.select();
+    try{ document.execCommand("copy"); toast("Travail copié"); }catch(_){ toast("Copie impossible sur cet appareil"); } ta.remove(); } }
+function initExport(){
+  const dlg=document.getElementById("dlgExport");
+  document.getElementById("btnExport").addEventListener("click",()=>dlg.showModal());
+  document.getElementById("exClose").addEventListener("click",()=>dlg.close());
+  document.getElementById("exDocx").addEventListener("click",()=>{ let by; try{ by=docxBytes(); }catch(e){ toast("Création du document Word impossible"); return; }
+    telechargerBlob(new Blob([by],{type:"application/vnd.openxmlformats-officedocument.wordprocessingml.document"}),nomFichier(".docx"),"Document Word"); });
+  document.getElementById("exJson").addEventListener("click",()=>{ S.maj=new Date().toISOString();
+    telechargerBlob(new Blob([JSON.stringify({activite:ACT_ID,version:1,travail:S},null,2)],{type:"application/json"}),nomFichier(".json"),"Sauvegarde"); });
+  document.getElementById("exCopy").addEventListener("click",copier);
+  document.getElementById("exPrint").addEventListener("click",()=>{ dlg.close(); setTimeout(()=>window.print(),120); });
+  document.getElementById("btnSave").addEventListener("click",()=>save(false));
+  document.getElementById("btnHome").addEventListener("click",()=>goto("accueil"));
+  const pop=document.getElementById("pop"); let POPBTN=null;
+  function hidePop(f){ if(pop.hidden) return; pop.hidden=true; if(POPBTN){ POPBTN.setAttribute("aria-pressed","false"); if(f) POPBTN.focus(); } POPBTN=null; }
+  function showPop(btn,term){
+    document.querySelectorAll("button.lex").forEach(x=>x.setAttribute("aria-pressed","false"));
+    document.getElementById("popTerm").textContent=term; document.getElementById("popDef").textContent=LEX[term]||"";
+    const z=document.getElementById("popTTS"); z.textContent=""; z.appendChild(speakBtn(()=>term+". "+(LEX[term]||""))); refreshTTS();
+    pop.hidden=false; pop.style.left="0px"; pop.style.top="0px";
+    const r=btn.getBoundingClientRect(), pr=pop.getBoundingClientRect(), vw=document.documentElement.clientWidth, vh=document.documentElement.clientHeight;
+    const left=Math.min(Math.max(8,r.left-24),Math.max(8,vw-pr.width-8)); let top=r.bottom+12;
+    if(top+pr.height>vh-8&&r.top-12-pr.height>8) top=r.top-12-pr.height;
+    pop.style.left=left+"px"; pop.style.top=top+"px"; btn.setAttribute("aria-pressed","true"); POPBTN=btn;
+    document.getElementById("popClose").focus(); document.getElementById("live").textContent=term+" : "+(LEX[term]||"");
+  }
+  document.getElementById("popClose").addEventListener("click",()=>hidePop(true));
+  document.addEventListener("click",(e)=>{ const b=e.target.closest?e.target.closest("button.lex"):null;
+    if(b){ if(POPBTN===b) hidePop(false); else showPop(b,b.getAttribute("data-term")); return; }
+    if(!pop.hidden&&!e.target.closest("#pop")) hidePop(false); });
+  document.addEventListener("keydown",(e)=>{ if(e.key==="Escape") hidePop(true); });
+  window.addEventListener("resize",()=>hidePop(false)); window.addEventListener("scroll",()=>hidePop(false),true);
+}
+(function init(){
+  const saved=load();
+  if(saved&&typeof saved==="object"){ S=Object.assign(S,saved); ["rep","val","aide","txt"].forEach(k=>{ if(!S[k]) S[k]={}; }); if(!LVLS.includes(S.niveau)) S.niveau="parcours"; }
+  EX=CFG.exos(S.niveau); initA11y(); initExport(); render();
+  window.addEventListener("beforeunload",()=>save(true)); setInterval(()=>save(true),20000);
+})();
+</script>
+</body>
+</html>
